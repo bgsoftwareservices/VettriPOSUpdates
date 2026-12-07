@@ -1,11 +1,11 @@
 {
     "stable":  {
-                   "version":  "1.0.3.0",
-                   "url":  "https://github.com/bgsoftwareservices/VettriPOSUpdates/releases/download/v1.0.3.0/VettriPOS_1.0.3.0.zip",
-                   "sha256":  "E4FC37930E42452A2A9FFE2FC123DA48FE8ED1F59CC8387F79A23C3637CE5F6B",
-                   "size":  6017413,
+                   "version":  "1.0.5.0",
+                   "url":  "https://github.com/bgsoftwareservices/VettriPOSUpdates/releases/download/v1.0.5.0/VettriPOS_1.0.5.0.zip",
+                   "sha256":  "A7F56AEBFD30EB912BA6355DCDDB0916EACE9AD1F79012132895D1B158D5004A",
+                   "size":  6017393,
                    "date":  "07-Dec-2026",
-                   "notes":  "VettriPOS desktop: Invoice 2 bill format, bill margins, customer code  - Settings ΓÇ║ Counter \u0026 bills: Bill format (Invoice 1 / Invoice 2), bill margin left / right / top (mm), Customer Code Prefix (prefix + 6-digit customer no.) - Invoice 2 thermal bill: two-line product rows (Product/HSN/GST/CESS, MRP/Rate/Qty/Amount), GST summary, customer, savings, points, outstanding, bill number barcode - Customers master shows the customer code - Migrations 019-022; BackupScreen missing using fixed - Projects moved to the VettriPOS folders; installer, software update publishing scripts and git hook; installer output ignored  Co-Authored-By: Claude Opus 5.5 \u003cnoreply@anthropic.com\u003e ",
+                   "notes":  "Overview in the app\u0027s green; onboard reset for a new customer\u0027s database  - Overview screen: filter panel, period buttons and header in the app theme green instead of navy - usp_onboard_reset: clears the old store\u0027s support portal sign-in, Google Drive backup account and backup history; @delete_customers_employees = 1 also deletes customers (walk-in kept) and employees  Co-Authored-By: Claude Opus 5.5 \u003cnoreply@anthropic.com\u003e ",
                    "mandatory":  false
                },
     "message":  ""
