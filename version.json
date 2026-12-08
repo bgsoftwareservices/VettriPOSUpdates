@@ -1,11 +1,11 @@
 {
     "stable":  {
-                   "version":  "1.0.5.0",
-                   "url":  "https://github.com/bgsoftwareservices/VettriPOSUpdates/releases/download/v1.0.5.0/VettriPOS_1.0.5.0.zip",
-                   "sha256":  "A7F56AEBFD30EB912BA6355DCDDB0916EACE9AD1F79012132895D1B158D5004A",
-                   "size":  6017393,
-                   "date":  "07-Dec-2026",
-                   "notes":  "Overview in the app\u0027s green; onboard reset for a new customer\u0027s database  - Overview screen: filter panel, period buttons and header in the app theme green instead of navy - usp_onboard_reset: clears the old store\u0027s support portal sign-in, Google Drive backup account and backup history; @delete_customers_employees = 1 also deletes customers (walk-in kept) and employees  Co-Authored-By: Claude Opus 5.5 \u003cnoreply@anthropic.com\u003e ",
+                   "version":  "1.0.6.0",
+                   "url":  "https://github.com/bgsoftwareservices/VettriPOSUpdates/releases/download/v1.0.6.0/VettriPOS_1.0.6.0.zip",
+                   "sha256":  "57C06BB920C13B9C4DBD2C40D8C8C83F2844E1646035BFBFEA16404A8AD98B28",
+                   "size":  6018433,
+                   "date":  "08-Dec-2026",
+                   "notes":  "VettriPOS desktop: POS-80C printing, Invoice 3, bill bottom margin  - Bills and credit notes on 80/58 mm rolls fall back to an ESC/POS raster image when the Windows driver cannot print (POS-80C: \"The handle is invalid\"); scaled to 512 dots so POS-80 printers do not cut the edges - Invoice 3 thermal bill format (compact cash bill) - Settings: bill margin bottom (mm); blank = automatic, 0 = none - Remove hiding the Windows taskbar - Installer: optionally attach a bundled database to the PC\u0027s SQL Server  Co-Authored-By: Claude Opus 5.5 \u003cnoreply@anthropic.com\u003e ",
                    "mandatory":  false
                },
     "message":  ""
