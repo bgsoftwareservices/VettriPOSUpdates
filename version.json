@@ -1,11 +1,11 @@
 {
     "stable":  {
-                   "version":  "1.0.6.0",
-                   "url":  "https://github.com/bgsoftwareservices/VettriPOSUpdates/releases/download/v1.0.6.0/VettriPOS_1.0.6.0.zip",
-                   "sha256":  "57C06BB920C13B9C4DBD2C40D8C8C83F2844E1646035BFBFEA16404A8AD98B28",
-                   "size":  6018433,
+                   "version":  "1.0.7.0",
+                   "url":  "https://github.com/bgsoftwareservices/VettriPOSUpdates/releases/download/v1.0.7.0/VettriPOS_1.0.7.0.zip",
+                   "sha256":  "04EE7D884013D537C315C8526B92965C9D6593C43F70CFFC2DAB2327A54EF76C",
+                   "size":  6022898,
                    "date":  "08-Dec-2026",
-                   "notes":  "VettriPOS desktop: POS-80C printing, Invoice 3, bill bottom margin  - Bills and credit notes on 80/58 mm rolls fall back to an ESC/POS raster image when the Windows driver cannot print (POS-80C: \"The handle is invalid\"); scaled to 512 dots so POS-80 printers do not cut the edges - Invoice 3 thermal bill format (compact cash bill) - Settings: bill margin bottom (mm); blank = automatic, 0 = none - Remove hiding the Windows taskbar - Installer: optionally attach a bundled database to the PC\u0027s SQL Server",
+                   "notes":  "VettriPOS desktop: POS-80C bills in the printer\u0027s own text  - When the Windows driver cannot print (POS-80C), bills and credit notes go to the printer as ESC/POS text in its own font (sharp, inside its print width) instead of an image; large type prints double size, Invoice 2\u0027s barcode in the printer\u0027s own Code 128 - Bill margins left / right / top / bottom apply to the text print as well - Tamil / Hindi / Telugu lines print as a small image of that line, its columns in line with the text rows  Co-Authored-By: Claude Opus 5.5 \u003cnoreply@anthropic.com\u003e ",
                    "mandatory":  false
                },
     "message":  ""
