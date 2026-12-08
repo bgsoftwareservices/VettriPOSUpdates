@@ -1,11 +1,11 @@
 {
     "stable":  {
-                   "version":  "1.0.7.0",
-                   "url":  "https://github.com/bgsoftwareservices/VettriPOSUpdates/releases/download/v1.0.7.0/VettriPOS_1.0.7.0.zip",
-                   "sha256":  "04EE7D884013D537C315C8526B92965C9D6593C43F70CFFC2DAB2327A54EF76C",
-                   "size":  6022898,
+                   "version":  "1.0.8.0",
+                   "url":  "https://github.com/bgsoftwareservices/VettriPOSUpdates/releases/download/v1.0.8.0/VettriPOS_1.0.8.0.zip",
+                   "sha256":  "CC6602BDB84DD1BA9B647673CF8EA236F718A15E718424FEF324EDD25B80E0FA",
+                   "size":  6023114,
                    "date":  "08-Dec-2026",
-                   "notes":  "VettriPOS desktop: POS-80C bills in the printer\u0027s own text  - When the Windows driver cannot print (POS-80C), bills and credit notes go to the printer as ESC/POS text in its own font (sharp, inside its print width) instead of an image; large type prints double size, Invoice 2\u0027s barcode in the printer\u0027s own Code 128 - Bill margins left / right / top / bottom apply to the text print as well - Tamil / Hindi / Telugu lines print as a small image of that line, its columns in line with the text rows",
+                   "notes":  "VettriPOS desktop: support sign-in link uses the portal server\u0027s time  - Raise Support Ticket / My Support Tickets: the one-time link is stamped with the portal server\u0027s time (its HTTP Date header), so a PC with a wrong clock or time zone no longer gets \"This login link has expired\"; the PC\u0027s clock is used only when the portal cannot be reached - Publish-Update.ps1: release notes without the Co-Authored-By line, signed BG Software Services",
                    "mandatory":  false
                },
     "message":  ""
