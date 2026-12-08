@@ -1,11 +1,11 @@
 {
     "stable":  {
-                   "version":  "1.0.8.0",
-                   "url":  "https://github.com/bgsoftwareservices/VettriPOSUpdates/releases/download/v1.0.8.0/VettriPOS_1.0.8.0.zip",
-                   "sha256":  "CC6602BDB84DD1BA9B647673CF8EA236F718A15E718424FEF324EDD25B80E0FA",
-                   "size":  6023114,
+                   "version":  "1.0.10.0",
+                   "url":  "https://github.com/bgsoftwareservices/VettriPOSUpdates/releases/download/v1.0.10.0/VettriPOS_1.0.10.0.zip",
+                   "sha256":  "057FD93FDAB5B24107964F32105B81689A843E5078C16A756D93A4512CEE0438",
+                   "size":  6023613,
                    "date":  "08-Dec-2026",
-                   "notes":  "VettriPOS desktop: support sign-in link uses the portal server\u0027s time  - Raise Support Ticket / My Support Tickets: the one-time link is stamped with the portal server\u0027s time (its HTTP Date header), so a PC with a wrong clock or time zone no longer gets \"This login link has expired\"; the PC\u0027s clock is used only when the portal cannot be reached - Publish-Update.ps1: release notes without the Co-Authored-By line, signed BG Software Services - BG Software Services",
+                   "notes":  "VettriPOS desktop: bill layout fixes, toolbar without Dashboard / Overview  - Invoice 3: wider Description column (17 of 47 characters); item names wrap inside it; the heading stays on one line - Large values (Bill No, Net Amount) on the same baseline as their labels - Invoice 1 NET AMOUNT across the full row, so large totals do not break - POS-80C text print: an amount in the last column takes room from the first column instead of breaking; Tamil rows with numbers in Arial Bold 8 pt and the name at 8 pt - Toolbar: Dashboard and Overview no longer shown (still in the menu) - BG Software Services",
                    "mandatory":  false
                },
     "message":  ""
