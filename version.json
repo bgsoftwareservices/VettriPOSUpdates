@@ -5,7 +5,7 @@
                    "sha256":  "04EE7D884013D537C315C8526B92965C9D6593C43F70CFFC2DAB2327A54EF76C",
                    "size":  6022898,
                    "date":  "08-Dec-2026",
-                   "notes":  "VettriPOS desktop: POS-80C bills in the printer\u0027s own text  - When the Windows driver cannot print (POS-80C), bills and credit notes go to the printer as ESC/POS text in its own font (sharp, inside its print width) instead of an image; large type prints double size, Invoice 2\u0027s barcode in the printer\u0027s own Code 128 - Bill margins left / right / top / bottom apply to the text print as well - Tamil / Hindi / Telugu lines print as a small image of that line, its columns in line with the text rows  Co-Authored-By: Claude Opus 5.5 \u003cnoreply@anthropic.com\u003e ",
+                   "notes":  "VettriPOS desktop: POS-80C bills in the printer\u0027s own text  - When the Windows driver cannot print (POS-80C), bills and credit notes go to the printer as ESC/POS text in its own font (sharp, inside its print width) instead of an image; large type prints double size, Invoice 2\u0027s barcode in the printer\u0027s own Code 128 - Bill margins left / right / top / bottom apply to the text print as well - Tamil / Hindi / Telugu lines print as a small image of that line, its columns in line with the text rows",
                    "mandatory":  false
                },
     "message":  ""
